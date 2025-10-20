@@ -31,6 +31,7 @@ Learning-Python/
 ├── 08_Advanced_Topics/         # Iterators, Generators, Context Managers, etc.
 ├── 09_Projects/                # Practical applications and larger projects
 └── Resources.md                # Helpful links, books, and courses
+```
 
 ## 🚀 Getting Started
 
