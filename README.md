@@ -18,20 +18,19 @@ The goal is to build a comprehensive resource that reflects my growth as a Pytho
 
 ## 🗂 Project Structure
 
-*(This structure is planned and will be populated as I progress.)*
+```text
 Learning-Python/
 │
-├── 01_Basics/ # Variables, Data Types, Operators, Control Flow
-├── 02_Data_Structures/ # Lists, Dictionaries, Tuples, Sets
-├── 03_Functions/ # Defining functions, Scope, Lambda, Decorators
+├── 01_Basics/                  # Variables, Data Types, Operators, Control Flow
+├── 02_Data_Structures/         # Lists, Dictionaries, Tuples, Sets
+├── 03_Functions/               # Defining functions, Scope, Lambda, Decorators
 ├── 04_Object_Oriented_Programming/ # Classes, Objects, Inheritance
-├── 05_Modules_Packages/ # Importing, creating modules, PIP
-├── 06_File_Handling/ # Reading from and writing to files
-├── 07_Error_Handling/ # Exceptions and debugging
-├── 08_Advanced_Topics/ # Iterators, Generators, Context Managers, etc.
-├── 09_Projects/ # Practical applications and larger projects
-└── Resources.md # Helpful links, books, and courses
-
+├── 05_Modules_Packages/        # Importing, creating modules, PIP
+├── 06_File_Handling/           # Reading from and writing to files
+├── 07_Error_Handling/          # Exceptions and debugging
+├── 08_Advanced_Topics/         # Iterators, Generators, Context Managers, etc.
+├── 09_Projects/                # Practical applications and larger projects
+└── Resources.md                # Helpful links, books, and courses
 
 ## 🚀 Getting Started
 
@@ -58,7 +57,7 @@ If you're also learning Python, feel free to explore the code! To run any of the
 
 I'll be using this section to track my learning milestones.
 
-*   **[Date]** - Repository created and initialized.
+*   **[20/10/2025]** - Repository created and initialized.
 *   *...future updates will be logged here...*
 
 ## 🤝 Contributing
