@@ -1,0 +1,13 @@
+Recipe: Kek Susu
+Ingredients:
+Tepung
+Telur
+Susu
+Serbuk Penaik
+Steps:
+Masukkan tepung dalam mixer
+Masukkan telur didalam mixer
+Masukkan serbuk penaik
+Masukkan adunan didalam oven
+Sapukan susu pada kek yang sudah siap
+---
